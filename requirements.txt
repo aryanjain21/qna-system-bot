@@ -1,0 +1,22 @@
+# Web crawling
+requests>=2.28.0
+beautifulsoup4>=4.11.0
+lxml>=4.9.0
+
+# Embeddings (local SentenceTransformer — no API key needed)
+sentence-transformers>=2.2.2
+
+# Vector database (local, persistent)
+chromadb>=0.4.0
+
+# API framework
+fastapi>=0.100.0
+uvicorn[standard]>=0.22.0
+
+# LLM provider (optional – only needed if LLM_PROVIDER=openai)
+openai>=1.0.0
+
+# Utilities
+python-dotenv>=1.0.0
+tqdm>=4.65.0
+pydantic>=2.0.0
